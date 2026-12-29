@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>The Shift at Buddy's</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <canvas id="scene"></canvas>
+  <div class="grain"></div>
+  <div id="flashlight"></div>
+
+  <header id="hud">
+    <div class="brand"><b>BUDDY'S</b><span>PIZZA PALACE</span></div>
+    <div class="nights"><span>NIGHT</span><b id="nightNo">01</b></div>
+  </header>
+
+  <div id="stats">
+    <div><span>POWER</span><div class="bar"><i id="powerBar"></i></div><b id="powerNum">100%</b></div>
+    <div><span>FLASHLIGHT</span><div class="bar green"><i id="flashBar"></i></div></div>
+  </div>
+
+  <aside id="objectives">
+    <div class="label">OBJECTIVES</div>
+    <div id="tasks"></div>
+  </aside>
+
+  <div id="prompt"><b>E</b><span>INTERACT</span></div>
+  <div id="scanMode"><i></i> SCAN MODE</div>
+  <div id="crosshair"></div>
+  <div id="damage"></div>
+
+  <div id="start" class="overlay">
+    <div class="start-card">
+      <div class="logo"><span>THE SHIFT</span><h1>AT BUDDY'S</h1></div>
+      <div class="character"><div class="head"><i></i></div><div class="hood"></div></div>
+      <p>THE BASEMENT IS NOT ABANDONED.</p>
+      <button id="startBtn">ENTER BUDDY'S <small>Night 1</small></button>
+      <div class="controls">WASD / ARROWS — MOVE &nbsp;·&nbsp; MOUSE — LOOK &nbsp;·&nbsp; E — INTERACT &nbsp;·&nbsp; F — FLASHLIGHT &nbsp;·&nbsp; Q — MECHANICAL ARM</div>
+    </div>
+  </div>
+
+  <div id="end" class="overlay hidden">
+    <div class="end-card"><span id="endKicker">NIGHT 1</span><h2 id="endTitle">SIGNAL LOST</h2><p id="endText"></p><button id="restartBtn">TRY AGAIN</button></div>
+  </div>
+
+  <div id="mobile" aria-label="touch controls">
+    <div id="joy"><i></i></div>
+    <button data-act="interact">E</button>
+    <button data-act="flash">F</button>
+    <button data-act="scan">Q</button>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
